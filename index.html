@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>কুরআন শিখি – ২৯ হরফ ও ৯টি নিয়ম</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Amiri+Quran&family=Noto+Sans+Bengali:wght@400;700&display=swap">
+<style>
+:root{--bg:#fffaf0;--card:#fff;--ink:#1b2a1f;--green:#0b6b3a;--gold:#b7791f;--soft:#e6f4ea;--line:#d9c9a3;--fs:1;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10190f;--card:#1a2a1b;--ink:#fdf6e3;--green:#6fe3a0;--gold:#f5c76a;--soft:#213a25;--line:#3b5a3e}}
+:root[data-theme="dark"]{--bg:#10190f;--card:#1a2a1b;--ink:#fdf6e3;--green:#6fe3a0;--gold:#f5c76a;--soft:#213a25;--line:#3b5a3e}
+*{box-sizing:border-box}
+html{scroll-padding-top:90px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Bengali","Hind Siliguri","Nirmala UI","Segoe UI",Arial,sans-serif;font-size:calc(1.4rem*var(--fs));line-height:1.7}
+.ar{font-family:"Amiri Quran","Amiri","Traditional Arabic","Noto Naskh Arabic",serif;direction:rtl;line-height:1.6}
+header{position:sticky;top:0;z-index:5;background:var(--green);color:#fff;padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+header h1{font-size:1.3rem;margin:0}
+nav,.tools{display:flex;gap:8px;flex-wrap:wrap}
+button,.nav a{font:inherit;font-size:1.1rem;font-weight:700;border:3px solid #fff;background:#fff;color:#0b6b3a;border-radius:14px;padding:8px 16px;cursor:pointer;text-decoration:none;min-height:48px}
+button:active{transform:scale(.96)}
+main{max-width:1100px;margin:auto;padding:16px}
+h2{font-size:2.1em;text-align:center;color:var(--green);margin:30px 0 6px;line-height:1.4}
+.sub{text-align:center;font-size:1.1em;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;direction:rtl;max-width:900px;margin:0 auto}
+.grid .card{display:grid;grid-template-columns:1fr 1fr;gap:2px;direction:rtl;align-items:center;padding:3px;border-width:3px;border-radius:16px}.c1,.c2{direction:ltr;min-width:0}.card .letter{font-size:3em;line-height:1.4;margin-bottom:0}.card .pic{font-size:1.9em}.card .word{font-size:1.2em;line-height:1.2}.card .name{font-size:1em;line-height:1.3}.card .num{font-size:.65em}.card .mean{font-size:.85em;line-height:1.3;font-weight:700}.mean .wd{display:inline-block;font-size:1.5em;line-height:1.2}.grid .snd{min-height:30px;padding:0 12px;font-size:.9em;margin-top:2px;border-width:2px;border-radius:10px;background:var(--green);color:#fff;border-color:var(--green)}
+.card{direction:ltr;background:var(--card);border:4px solid var(--line);border-radius:24px;padding:14px;text-align:center;cursor:pointer;transition:.15s}
+.card:hover,.card:focus{border-color:var(--gold);transform:translateY(-3px);outline:none}
+.num{display:inline-block;background:var(--gold);color:#fff;border-radius:50%;min-width:2.2em;height:2.2em;line-height:2.2em;font-weight:700;font-size:.8em;padding:0 6px}
+.letter{font-size:6.5em;line-height:1.7;margin-bottom:6px;color:var(--green);font-weight:700}
+.pic{font-size:4.2em;line-height:1.1}
+.word{font-size:2.2em;line-height:1.3}
+.name{font-weight:700;font-size:1.3em}
+.mean{font-size:1em;opacity:.9}
+.rule{background:var(--card);border:4px solid var(--line);border-radius:28px;padding:18px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin-bottom:18px}
+.rule .pic{font-size:6em;background:var(--soft);border-radius:24px;padding:10px 18px}
+.rule h3{margin:0;font-size:1.6em;color:var(--green)}
+.rule h3 small{color:var(--gold);font-size:.7em}
+.rule p{margin:6px 0}
+.ex{background:var(--soft);border-radius:16px;padding:8px 16px;display:inline-flex;gap:14px;align-items:center;flex-wrap:wrap}
+.ex .ar{font-size:2.8em;line-height:1.4;direction:ltr}
+.say{background:var(--green);color:#fff;border-color:var(--green)}
+@media(max-width:1000px){.grid{gap:3px}}
+@media(max-width:640px){.rule{grid-template-columns:1fr;text-align:center}.rule .pic{justify-self:center}.grid{grid-template-columns:1fr;gap:8px}.grid .card{padding:6px 8px;border-width:3px;border-radius:20px}.card .letter{font-size:4.2em}.card .pic{font-size:3em}.card .name{font-size:1.1em}.card .num{font-size:.7em}.card .mean{font-size:1em}.grid .snd{min-height:42px;font-size:1em}header{padding:8px 10px}header h1{font-size:1.1rem}button,.nav a{padding:6px 12px;font-size:1rem;min-height:44px}main{padding:8px}h2{font-size:1.6em}.sub{font-size:1em}.rule{padding:12px}.rule .pic{font-size:4.5em}.rule h3{font-size:1.4em}.ex .ar{font-size:2.2em}.box{padding:16px}.box .letter{font-size:8em}.box .pic{font-size:5em}.box .word{font-size:2.6em}}
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.75);display:none;align-items:center;justify-content:center;z-index:20;padding:16px}
+#modal.on{display:flex}
+.box{background:var(--card);border:6px solid var(--gold);border-radius:32px;padding:24px;text-align:center;max-width:520px;width:100%;max-height:100%;overflow:auto}
+.box .letter{font-size:11em}
+.box .pic{font-size:7em}
+.box .word{font-size:3.4em}
+.box button{margin:6px;border-color:var(--green);background:var(--green);color:#fff}
+.box button.x{background:#fff;color:var(--green)}
+footer{text-align:center;padding:30px;font-size:1em;opacity:.85}
+</style>
+</head>
+<body>
+<main>
+  <h2 id="letters">২৯টি আরবি হরফ <span class="ar">الحروف</span></h2>
+  <p class="sub">যেকোনো হরফে চাপ দিন, বড় করে দেখুন ও শুনুন। প্রতিটি হরফের সাথে একটি ছবি আছে, মনে রাখতে সহজ হবে।</p>
+  <div class="grid" id="lgrid" dir="rtl"></div>
+
+  <h2 id="rules">কুরআন পড়ার ৯টি নিয়ম</h2>
+  <p class="sub">নয়টি নিয়ম শিখেই ঠিকঠাক ভাবে কুরআন পড়ুন। 🔊 চাপ দিলে উদাহরণ শুনতে পাবেন।</p>
+  <div id="rgrid"></div>
+</main>
+<footer>প্রতিদিন একটু একটু অনুশীলন করুন। সঠিক উচ্চারণের জন্য শিক্ষকের কাছে শিখুন। 🌙</footer>
+
+<div id="modal" role="dialog" aria-modal="true"><div class="box" id="mbox"></div></div>
+
+<script>
+const bn=n=>String(n).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
+// [হরফ, নাম, আরবি শব্দ, শব্দের উচ্চারণ, অর্থ, ছবি]
+const L=[
+["ا","আলিফ","أسد","আসাদ","সিংহ","🦁"],["ب","বা","بطة","বাত্তা","হাঁস","🦆"],["ت","তা","تفاحة","তুফফাহা","আপেল","🍎"],
+["ث","ছা","ثعلب","ছা'লাব","শিয়াল","🦊"],["ج","জিম","جمل","জামাল","উট","🐪"],["ح","হা","حصان","হিসান","ঘোড়া","🐴"],
+["خ","খা","خروف","খারুফ","ভেড়া","🐑"],["د","দাল","دب","দুব্ব","ভালুক","🐻"],["ذ","যাল","ذرة","যুরাহ","ভুট্টা","🌽"],
+["ر","রা","ريشة","রীশাহ","পালক","🪶"],["ز","যা","زرافة","যারাফাহ","জিরাফ","🦒"],["س","সিন","سمكة","সামাকাহ","মাছ","🐟"],
+["ش","শিন","شمس","শামস","সূর্য","☀️"],["ص","সোয়াদ","صقر","সাক্বর","বাজপাখি","🦅"],["ض","দোয়াদ","ضفدع","দিফদা'","ব্যাঙ","🐸"],
+["ط","তোয়া","طائرة","তা'য়িরাহ","বিমান","✈️"],["ظ","যোয়া","ظرف","যারফ","খাম","✉️"],["ع","আইন","عنب","ইনাব","আঙুর","🍇"],
+["غ","গাইন","غيمة","গাইমাহ","মেঘ","☁️"],["ف","ফা","فيل","ফীল","হাতি","🐘"],["ق","ক্বাফ","قمر","ক্বামার","চাঁদ","🌙"],
+["ك","কাফ","كلب","কালব","কুকুর","🐶"],["ل","লাম","ليمون","লাইমুন","লেবু","🍋"],["م","মীম","موز","মাউয","কলা","🍌"],
+["ن","নূন","نحلة","নাহলাহ","মৌমাছি","🐝"],["و","ওয়াও","وردة","ওয়ারদাহ","গোলাপ","🌹"],["ه","হা","هاتف","হাতিফ","ফোন","📱"],
+["ء","হামযা","ماء","মা'","পানি","💧"],["ي","ইয়া","يد","ইয়াদ","হাত","✋"]
+];
+const R=[
+["🔤","হরফ","আরবি বর্ণ","আরবি হরফ/বর্ণ/অক্ষর — ২৯টি। মাখরাজ = হরফ উচ্চারণের স্থান। সিফাত = হরফের গুণ/বৈশিষ্ট্য।","ا ب ت ث"],
+["✨","হরকত","ছোট স্বর","এক যবর, এক যের, এক পেশ। তাড়াতাড়ি করে পড়তে হয়।","بَ بِ بُ"],
+["✌️","তানভীন","দুই চিহ্ন","দুই যবর, দুই যের, দুই পেশ।","بً بٍ بٌ"],
+["📏","মাদ্দ","টেনে পড়া","টেনে পড়া। এক আলিফ টান, তিন আলিফ টান ও আরও লম্বা টান।","قَالَ"],
+["⭕","সাকিন / জযম","জযমওয়ালা হরফ","সাকিন/জযম ওয়ালা হরফ — স্বরহীন, থেমে পড়তে হয়।","مِنْ"],
+["💪","তাশদীদ","দ্বিত্ব হরফ","তাশদীদ (ّ) থাকলে হরফ দুইবার পড়তে হয়, জোর দিয়ে।","رَبَّ"],
+["👃","গুন্নাহ","নাকের আওয়াজ","নুন সাকিন, মীম সাকিন, ওয়াজিব গুন্নাহ (ন্ ও ম্ তাশদীদ)। নাকের মধ্যে আওয়াজ ধরে রেখে গুন্নাহ করতে হয়।","إِنَّ"],
+["⚽","কুলকুলা","ধাক্কা দিয়ে পড়া","ক্বাফ, ত্ব, বা, জীম, দাল (ق ط ب ج د) — বলের ধাক্কার মতো করে পড়তে হবে।","أَحَدْ"],
+["🛑","ওয়াক্ফ","থামা","ওয়াক্ফ করার নিয়ম অথবা আয়াত মিল করে পড়ার নিয়ম।","الْعَالَمِينْ"]
+];
+const g=document.getElementById('lgrid'),m=document.getElementById('modal'),mb=document.getElementById('mbox');
+L.forEach((l,i)=>{
+ const d=document.createElement('div');d.className='card';d.tabIndex=0;
+ d.innerHTML=`<div class="c1"><span class="num">${bn(i+1)}</span><div class="letter ar">${l[0]}</div><div class="name">${l[1]}</div></div><div class="c2"><div class="pic">${l[5]}</div><div class="mean">${l[3]} – ${l[4]}, <span class="ar wd">${l[2]}</span></div><button class="snd" aria-label="আওয়াজ শুনুন">🔊</button></div>`;
+ d.querySelector('.snd').onclick=e=>{e.stopPropagation();speak(l[2])};d.onclick=()=>show(i);d.onkeydown=e=>{if(e.key==='Enter')show(i)};g.appendChild(d);
+});
+const rg=document.getElementById('rgrid');
+R.forEach((r,i)=>{
+ const d=document.createElement('div');d.className='rule';
+ d.innerHTML=`<div class="pic">${r[0]}</div><div><h3>${bn(i+1)}। ${r[1]} <small>– ${r[2]}</small></h3><p>${r[3]}</p><div class="ex"><span class="ar">${r[4]}</span><button class="say" data-t="${r[4]}">🔊 শুনুন</button></div></div>`;
+ rg.appendChild(d);
+});
+function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';u.rate=.6;speechSynthesis.speak(u)}catch(e){}}
+document.addEventListener('click',e=>{const b=e.target.closest('.say');if(b)speak(b.dataset.t)});
+let cur=0;
+function show(i){cur=i;const l=L[i];
+ mb.innerHTML=`<div class="num">${bn(i+1)} / ${bn(29)}</div><div class="letter ar">${l[0]}</div><div class="name">${l[1]}</div><div class="pic">${l[5]}</div><div class="word ar">${l[2]}</div><div class="mean">${l[3]} – ${l[4]}</div>
+ <div><button onclick="speak('${l[0]}')">🔊 হরফ</button><button onclick="speak('${l[2]}')">🔊 শব্দ</button></div>
+ <div><button onclick="show((cur+28)%29)">⬅ পিছনে</button><button onclick="show((cur+1)%29)">সামনে ➡</button><button class="x" onclick="m.classList.remove('on')">✖ বন্ধ</button></div>`;
+ m.classList.add('on');speak(l[0]);}
+m.onclick=e=>{if(e.target===m)m.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')m.classList.remove('on')});
+</script>
+</body>
+</html>
